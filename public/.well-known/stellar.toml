@@ -1,4 +1,4 @@
-ACCOUNTS = []
+ACCOUNTS = ["GBCJSKXTZX5CYKJGBGQPYEATLSGR4EPRUOL7EKIDCDOZ4UC67BBQRCSO"]
 VERSION = "0.1.0"
 NETWORK_PASSPHRASE="Public Global Stellar Network ; September 2015"
 SIGNING_KEY = ""
@@ -9,14 +9,17 @@ TRANSFER_SERVER_SEP0024 = "https://api.clic.world/sep24"
 [[CURRENCIES]]
 code="CLIX"
 issuer="GBCJSKXTZX5CYKJGBGQPYEATLSGR4EPRUOL7EKIDCDOZ4UC67BBQRCSO"
+status="live"
+display_decimals=7
 is_asset_anchored=false
 name="CLIX Token"
-desc="CLIX is a utility token issued by CLIC, designed to power digital financial services and transactions within the CLIC ecosystem."
-image="https://clic.world/assets/images/clix-token-logo.png"
+desc="CLIX is the utility token of the CLIC.world ecosystem, issued by CLIC.world on the Stellar network. It is used inside the CLIX Wallet, on ClicHub (https://clichub.io) and across other CLIC services to access features, pay for services and move value between users within the ecosystem."
+conditions="CLIX is a utility token for use within CLIC.world products and services, including the CLIX Wallet and ClicHub (clichub.io). It is not anchored to or redeemable for any fiat currency or other asset, and it is not offered as an investment."
+image="https://meta.stellar.expert/uwi34s2nm3q7tjd2pdx4hobe6etggnxufmfhg3hg26kdllrtlgba"
 
 [DOCUMENTATION]
 ORG_NAME = "CLIC.world"
 ORG_URL = "https://clic.world"
-ORG_DESCRIPTION = "CLIC.world is a fintech company providing innovative digital financial services and solutions."
+ORG_DESCRIPTION = "CLIC.world is a fintech company providing innovative digital financial services and solutions, including the CLIX Wallet, ClicHub (clichub.io) and the CLIX utility token."
 ORG_LOGO="https://clic.world/assets/images/clic-logo.png"
 ORG_SUPPORT_EMAIL="support@clic.world"
