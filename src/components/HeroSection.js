@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import { Container, buttonClass } from './ui';
 
 const HeroSection = ({ clixPriceUSD, clixPriceXLM, xlmToUSD, scrollToSection }) => {
@@ -26,7 +26,7 @@ const HeroSection = ({ clixPriceUSD, clixPriceXLM, xlmToUSD, scrollToSection }) 
               Community-owned finance powered by responsible AI and the blockchain.
             </p>
 
-            <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:gap-4">
+            <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-4">
               <button type="button" onClick={() => scrollToSection('contact')} className={buttonClass('gold', 'px-7 py-3.5')}>
                 Join the Movement
                 <ArrowRight aria-hidden="true" className="h-4 w-4" />
@@ -34,6 +34,10 @@ const HeroSection = ({ clixPriceUSD, clixPriceXLM, xlmToUSD, scrollToSection }) 
               <button type="button" onClick={() => scrollToSection('clix')} className={buttonClass('ghostDark', 'px-7 py-3.5')}>
                 Explore CLIX
               </button>
+              <a href="https://payments.clicworld.app" className={buttonClass('ghostDark', 'px-7 py-3.5')}>
+                Open Web App
+                <ArrowUpRight aria-hidden="true" className="h-4 w-4" />
+              </a>
             </div>
           </div>
 
