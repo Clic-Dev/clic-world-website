@@ -31,33 +31,32 @@ const HeroSection = ({ clixPriceUSD, clixPriceXLM, xlmToUSD, scrollToSection }) 
                 Join the Movement
                 <ArrowRight aria-hidden="true" className="h-4 w-4" />
               </button>
-              <button type="button" onClick={() => scrollToSection('clix')} className={buttonClass('ghostDark', 'px-7 py-3.5')}>
-                Explore CLIX
-              </button>
-              <a href="https://payments.clicworld.app" className={buttonClass('ghostDark', 'px-7 py-3.5')}>
-                Open Web App
+              <a
+                href="https://payments.clicworld.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                className={buttonClass('ghostDark', 'px-7 py-3.5')}
+              >
+                Open CLIX Portal
                 <ArrowUpRight aria-hidden="true" className="h-4 w-4" />
+                <span className="sr-only">(opens in a new tab)</span>
               </a>
             </div>
           </div>
 
-          {/* Right Image */}
+          {/* Right Image: the Clic Wallet and ClicPOS apps */}
           <div className="lg:col-span-5">
-            <figure className="relative mx-auto max-w-lg lg:max-w-none">
-              <div aria-hidden="true" className="absolute -inset-4 rounded-[2.25rem] bg-gradient-to-br from-brand-500/40 via-transparent to-gold-500/25 blur-2xl" />
-              <div className="relative aspect-[4/3] overflow-hidden rounded-3xl ring-1 ring-white/15">
-                <img
-                  src={`${process.env.PUBLIC_URL}/community-group.jpg`}
-                  alt="Community collaboration and digital engagement"
-                  className="h-full w-full object-cover"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-navy-950/85 via-navy-950/10 to-transparent" />
-                <figcaption className="absolute inset-x-0 bottom-0 p-6 sm:p-7">
-                  <div className="font-display text-lg font-bold">Building Tomorrow</div>
-                  <div className="mt-1 text-sm text-white/75">Community-Focussed Finance</div>
-                </figcaption>
-              </div>
-            </figure>
+            {/* lg:-ml-16 widens the image into the space the headline leaves (it ends 110px+ short of the column). */}
+            <div className="relative mx-auto max-w-md sm:max-w-lg lg:-ml-16 lg:max-w-none">
+              <div aria-hidden="true" className="absolute inset-[6%] rounded-full bg-brand-500/35 blur-3xl" />
+              <img
+                src={`${process.env.PUBLIC_URL}/hero-apps.webp`}
+                width={1628}
+                height={1318}
+                alt="The Clic Wallet and ClicPOS apps: crypto, gold and silver holdings, sending money, and taking a payment"
+                className="relative h-auto w-full"
+              />
+            </div>
           </div>
         </div>
       </Container>
